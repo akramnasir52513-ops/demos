@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T & I Consultants and Law Associates — Study, Visit, Immigration, Settlement</title>
+<meta name="description" content="T & I Consultants and Law Associates — London, Riga, Attock, Islamabad, Hazro. Study, Visit, Immigration, Settlement. WhatsApp 0300 8544320.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0b2340;--navy2:#123a66;--gold:#c9a227;--teal:#0e7c86;--bg:#f6f8fb;--text:#1c2b3a;--muted:#5b6b7c;--wa:#25d366}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--text);background:var(--bg);overflow-x:hidden;line-height:1.55}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+/* Header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,35,64,.97);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-badge{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#e8c85a);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:var(--navy);animation:pop .7s ease both}
+.logo b{font-size:18px;letter-spacing:.3px;display:block;line-height:1.1}
+.logo small{color:#bcd0e6;font-size:11px;letter-spacing:1.4px;text-transform:uppercase}
+.hbtns{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;font-weight:700;font-size:14px;transition:transform .2s,box-shadow .2s;border:none;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;animation:wabounce 2.2s ease-in-out infinite}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#e8c85a);color:var(--navy)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+nav{display:flex;gap:18px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#d7e5f4;font-size:14px;font-weight:600;white-space:nowrap;position:relative;padding-bottom:3px}
+nav a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .3s}
+nav a:hover::after{width:100%}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes wabounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.wa-ico{width:20px;height:20px;fill:#fff;flex:none;animation:wiggle 2.2s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(0)}10%{transform:rotate(-12deg)}20%{transform:rotate(10deg)}30%{transform:rotate(0)}}
+/* Hero slider */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.slides{position:relative;height:520px}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;animation:kenburns 7s ease forwards}
+@keyframes kenburns{from{transform:scale(1.12)}to{transform:scale(1)}}
+.slide::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,35,64,.45),rgba(11,35,64,.88))}
+.hero-in{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.pill{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;background:rgba(201,162,39,.16);border:1.5px solid var(--gold);color:#f3d97a;padding:7px 16px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.6px;animation:floaty 3s ease-in-out infinite;position:relative;overflow:hidden}
+.pill::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 2.8s ease-in-out infinite}
+@keyframes shine{to{left:130%}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.hero h1{font-size:38px;line-height:1.15;margin:16px 0 12px;animation:rise .9s ease both}
+.hero h1 span{background:linear-gradient(90deg,#f3d97a,#e8c85a,#fff2c4,#f3d97a);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 3s linear infinite}
+@keyframes gradmove{to{background-position:200% center}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero p{color:#d7e5f4;font-size:16px;max-width:560px;animation:rise .9s .15s ease both}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;animation:rise .9s .3s ease both}
+.dots{position:absolute;bottom:16px;left:0;right:0;z-index:3;display:flex;justify-content:center;gap:8px}
+.dots button{width:10px;height:10px;border-radius:999px;border:none;background:rgba(255,255,255,.45);cursor:pointer;transition:all .3s}
+.dots button.on{width:28px;background:var(--gold)}
+/* Trust strip */
+.trust{background:#fff;border-bottom:1px solid #e3eaf2}
+.trust .wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:20px;padding-bottom:20px}
+.titem{display:flex;gap:10px;align-items:flex-start}
+.titem .ic{width:40px;height:40px;flex:none;border-radius:10px;background:#eaf2fb;display:flex;align-items:center;justify-content:center;font-size:19px}
+.titem b{font-size:14px;display:block}
+.titem span{font-size:12.5px;color:var(--muted)}
+/* Sections */
+section{padding:52px 0}
+.kicker{color:var(--teal);font-weight:800;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+h2{font-size:28px;color:var(--navy);margin:6px 0 8px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:28px}
+.line{width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--teal));margin-bottom:18px;transform-origin:left}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.left{transform:translateX(-34px)}
+.reveal.right{transform:translateX(34px)}
+.reveal.zoom{transform:scale(.92)}
+.reveal.show{opacity:1;transform:none}
+/* Services */
+.cards{display:grid;gap:20px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 26px rgba(11,35,64,.09);border:1px solid #e6edf5;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(11,35,64,.16)}
+.card .ph{height:190px;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.08)}
+.card .bd{padding:20px}
+.card h3{color:var(--navy);font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.card ul{list-style:none;margin-bottom:18px}
+.card li{font-size:14px;padding:4px 0 4px 24px;position:relative}
+.card li::before{content:'✓';position:absolute;left:0;color:var(--teal);font-weight:800}
+/* About */
+.about{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff}
+.about h2{color:#fff}
+.about .sub{color:#c4d6ea}
+.about-grid{display:grid;gap:26px}
+.about img.main{border-radius:18px;height:300px;width:100%;object-fit:cover;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.checks{list-style:none;display:grid;gap:12px;margin-top:6px}
+.checks li{display:flex;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;font-size:15px}
+.checks .tick{width:26px;height:26px;flex:none;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center}
+/* Process */
+.steps{display:grid;gap:18px}
+.step{background:#fff;border-radius:18px;padding:22px;border:1px solid #e6edf5;box-shadow:0 8px 22px rgba(11,35,64,.07);position:relative;transition:transform .3s}
+.step:hover{transform:translateX(6px)}
+.step .num{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--navy2));color:#fff;font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(14,124,134,.35)}50%{box-shadow:0 0 0 10px rgba(14,124,134,0)}}
+.step h3{color:var(--navy);margin-bottom:6px}
+.step p{color:var(--muted);font-size:14.5px}
+.note{margin-top:18px;background:#fff8e1;border:1px solid #f0dfa0;border-radius:14px;padding:14px 18px;font-size:14px;color:#6b5a14}
+/* Contact */
+.contact-grid{display:grid;gap:22px}
+.cinfo{background:var(--navy);color:#fff;border-radius:18px;padding:26px}
+.cinfo h3{margin-bottom:16px;font-size:20px}
+.crow{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.13);font-size:15px}
+.crow:last-of-type{border:none}
+.crow .ic{font-size:19px}
+.crow small{display:block;color:#a9c0d8;font-size:12px;letter-spacing:1px;text-transform:uppercase}
+form{background:#fff;border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(11,35,64,.1);border:1px solid #e6edf5}
+form h3{color:var(--navy);margin-bottom:16px;font-size:20px}
+label{font-size:13px;font-weight:700;color:var(--navy);display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #d5e0ec;border-radius:12px;font-size:15px;font-family:inherit;background:#fbfdff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,124,134,.15)}
+form .btn{width:100%;justify-content:center;margin-top:20px;padding:15px;font-size:16px}
+footer{background:#081a30;color:#9db4cc;text-align:center;padding:30px 18px 96px;font-size:13.5px}
+footer b{color:#fff}
+/* Floating WA */
+.float-wa{position:fixed;right:16px;bottom:86px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(37,211,102,.45);animation:wabounce 2s ease-in-out infinite}
+.float-wa::before,.float-wa::after{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid rgba(37,211,102,.6);animation:ring 2s ease-out infinite}
+.float-wa::after{animation-delay:1s}
+@keyframes ring{from{transform:scale(1);opacity:1}to{transform:scale(1.75);opacity:0}}
+.float-wa svg{width:32px;height:32px;fill:#fff;animation:wiggle 2s ease-in-out infinite}
+/* Sticky mobile bar */
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 -4px 18px rgba(0,0,0,.18)}
+.stickybar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:16px;font-weight:800;font-size:15px}
+.stickybar .call{background:#fff;color:var(--navy)}
+.stickybar .wa{background:var(--wa);color:#fff}
+.stickybar svg{width:20px;height:20px;fill:#fff;animation:wiggle 2s ease-in-out infinite}
+@media(min-width:760px){
+ .hero h1{font-size:52px}
+ .slides{height:560px}
+ .trust .wrap{grid-template-columns:repeat(4,1fr)}
+ .cards{grid-template-columns:repeat(3,1fr)}
+ .about-grid{grid-template-columns:1fr 1fr;align-items:center}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .contact-grid{grid-template-columns:1fr 1.2fr}
+ .stickybar{display:none}
+ .float-wa{bottom:24px}
+ footer{padding-bottom:30px}
+ h2{font-size:34px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <div class="hbar">
+   <a class="logo" href="#">
+    <span class="logo-badge">T&I</span>
+    <span><b>T & I Consultants</b><small>Law Associates · Since 2004</small></span>
+   </a>
+   <div class="hbtns">
+    <a class="btn btn-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20%2F%20visa%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+   </div>
+  </div>
+  <nav>
+   <a href="#services">Services</a>
+   <a href="#about">About</a>
+   <a href="#offices">Offices</a>
+   <a href="#process">Process</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<div class="hero">
+ <div class="slides" id="slides">
+  <div class="slide on"><img src="https://images.pexels.com/photos/256490/pexels-photo-256490.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="University building"></div>
+  <div class="slide"><img src="https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Graduation"></div>
+  <div class="slide"><img src="https://images.pexels.com/photos/1438072/pexels-photo-1438072.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Students studying"></div>
+  <div class="slide"><img src="https://images.pexels.com/photos/120049/pexels-photo-120049.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="University campus"></div>
+ </div>
+ <div class="hero-in">
+  <div class="wrap">
+   <span class="pill">⚖️ STUDY · VISIT · IMMIGRATION · SETTLEMENT</span>
+   <h1>Bahar Jane Ka Plan,<br><span>2004 Se Bharose Ke Sath</span></h1>
+   <p>T & I Consultants and Law Associates — London, Riga aur Pakistan (Attock, Islamabad, Hazro) offices. Study, Visit, Immigration aur Settlement ki mukammal guidance.</p>
+   <div class="hero-cta">
+    <a class="btn btn-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20%2F%20visa%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp Par Baat Karen</a>
+    <a class="btn btn-ghost" href="#services">Services Dekhen</a>
+   </div>
+  </div>
+ </div>
+ <div class="dots" id="dots"></div>
+</div>
+
+<div class="trust">
+ <div class="wrap">
+  <div class="titem reveal"><span class="ic">🏢</span><span><b>Asal Office</b><span>London · Riga · Attock · Islamabad · Hazro</span></span></div>
+  <div class="titem reveal"><span class="ic">🎓</span><span><b>Since 2004</b><span>20 saal se zyada tajurba</span></span></div>
+  <div class="titem reveal"><span class="ic">🛂</span><span><b>IELTS Institute</b><span>Apna IELTS institute bhi</span></span></div>
+  <div class="titem reveal"><span class="ic">💬</span><span><b>Seedha Rabta</b><span>WhatsApp par foran jawab</span></span></div>
+ </div>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <p class="kicker reveal">Hamari Services</p>
+  <h2 class="reveal">Study Se Settlement Tak, Aik Hi Jagah</h2>
+  <div class="line reveal"></div>
+  <p class="sub reveal">Har service ke liye WhatsApp par seedha baat karen — pehle apni maloomat den, phir hum aap ko sahi rasta batayenge.</p>
+  <div class="cards">
+   <article class="card reveal left">
+    <div class="ph"><img src="https://images.pexels.com/photos/1454360/pexels-photo-1454360.jpeg?auto=compress&cs=tinysrgb&w=900" alt="University admission"></div>
+    <div class="bd">
+     <h3>🎓 Study Visa</h3>
+     <p>Sahi university, course aur mulk chunne se lekar admission aur study visa file tak mukammal guidance.</p>
+     <ul><li>Course aur university selection</li><li>Admission requirements check</li><li>Application file tayyari</li></ul>
+     <a class="btn btn-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20guidance%20chahiye." target="_blank" rel="noopener">Study Ke Liye Message</a>
+    </div>
+   </article>
+   <article class="card reveal zoom">
+    <div class="ph"><img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Visa processing documents"></div>
+    <div class="bd">
+     <h3>✈️ Visit & Immigration</h3>
+     <p>Visit visa aur immigration cases ki file tayyari — documents check se lekar application tak.</p>
+     <ul><li>Documents checklist aur check</li><li>Visa application tayyari</li><li>Har step par update</li></ul>
+     <a class="btn btn-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20visa%20processing%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener">Visit / Immigration Message</a>
+    </div>
+   </article>
+   <article class="card reveal right">
+    <div class="ph"><img src="https://images.pexels.com/photos/5212345/pexels-photo-5212345.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Counselling session"></div>
+    <div class="bd">
+     <h3>🏠 Settlement & IELTS</h3>
+     <p>Settlement cases ki legal guidance, aur apne IELTS institute me tayyari bhi.</p>
+     <ul><li>Settlement case guidance</li><li>IELTS tayyari</li><li>Legal mashwara</li></ul>
+     <a class="btn btn-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20counselling%20chahiye." target="_blank" rel="noopener">Settlement / IELTS Message</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div class="reveal left">
+   <p class="kicker" style="color:#f3d97a">T & I Consultants</p>
+   <h2>2004 Se Chalta Hua Naam, Paanch Offices</h2>
+   <div class="line"></div>
+   <p class="sub">London aur Riga se lekar Attock, Islamabad aur Hazro tak — jahan bhi hon, aap ki file aik hi team ke hath me rehti hai.</p>
+   <ul class="checks">
+    <li><span class="tick">✓</span><span><b>Pakistan Offices</b><br>Attock · Islamabad · Hazro — aa kar khud milen</span></li>
+    <li><span class="tick">✓</span><span><b>International Offices</b><br>London (UK) · Riga (Latvia)</span></li>
+    <li><span class="tick">✓</span><span><b>Seedhi baat, koi jhoota wada nahi</b><br>Jo ho sakta hai wahi batate hain, pehle din se</span></li>
+   </ul>
+  </div>
+  <div class="reveal right">
+   <img class="main" src="https://images.pexels.com/photos/6147369/pexels-photo-6147369.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Students on campus">
+  </div>
+ </div>
+</section>
+
+<section id="offices" style="background:#eef3f9">
+ <div class="wrap">
+  <p class="kicker reveal">Hamare Offices</p>
+  <h2 class="reveal">Paanch Sheher, Aik Team</h2>
+  <div class="line reveal"></div>
+  <div class="steps">
+   <div class="step reveal"><div class="num">🇬🇧</div><h3>London</h3><p>United Kingdom office</p></div>
+   <div class="step reveal"><div class="num">🇱🇻</div><h3>Riga</h3><p>Latvia office</p></div>
+   <div class="step reveal"><div class="num">🇵🇰</div><h3>Attock</h3><p>Pakistan office</p></div>
+   <div class="step reveal"><div class="num">🇵🇰</div><h3>Islamabad · Hazro</h3><p>Pakistan offices</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="wrap">
+  <p class="kicker reveal">Tareeqa</p>
+  <h2 class="reveal">Kaam Kaise Hota Hai?</h2>
+  <div class="line reveal"></div>
+  <p class="sub reveal">Char asaan steps — pehle baat, phir file, phir har step par update.</p>
+  <div class="steps">
+   <div class="step reveal"><div class="num">1</div><h3>Pehli Baat</h3><p>WhatsApp ya office aa kar apni taleem aur plan batayen.</p></div>
+   <div class="step reveal"><div class="num">2</div><h3>Documents Check</h3><p>Hum aap ke documents check karke kami pehle hi bata dete hain.</p></div>
+   <div class="step reveal"><div class="num">3</div><h3>File Tayyari</h3><p>Admission aur visa file mukammal tayyar karke apply kia jata hai.</p></div>
+   <div class="step reveal"><div class="num">4</div><h3>Har Step Update</h3><p>File jahan tak pohanchi, aap ko waqt par khabar milti rehti hai.</p></div>
+  </div>
+  <p class="note reveal">ℹ️ Saaf baat: admission university ka aur visa ka faisla embassy ka hota hai. Humara kaam aap ki file ko sahi aur mukammal tareeqe se tayyar karna hai.</p>
+ </div>
+</section>
+
+<section id="contact" style="background:#fff">
+ <div class="wrap">
+  <p class="kicker reveal">Rabta</p>
+  <h2 class="reveal">Aaj Hi Baat Shuru Karen</h2>
+  <div class="line reveal"></div>
+  <div class="contact-grid">
+   <div class="cinfo reveal left">
+    <h3>T & I Consultants</h3>
+    <div class="crow"><span class="ic">📍</span><span><small>Office</small>Attock · Islamabad · Hazro · London · Riga</span></div>
+    <div class="crow"><span class="ic">📱</span><span><small>WhatsApp / Call</small><a href="tel:+923008544320">0300 8544320</a></span></div>
+    <div class="crow"><span class="ic">🗺️</span><span><small>Map</small><a href="https://www.google.com/maps/search/?api=1&query=T+and+I+Consultants+Attock" target="_blank" rel="noopener" style="color:#f3d97a;font-weight:700">Google Maps Par Dekhen →</a></span></div>
+    <a class="btn btn-wa" style="margin-top:18px" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20%2F%20visa%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp Karen</a>
+   </div>
+   <form id="cform" class="reveal right">
+    <h3>Message Bhejen</h3>
+    <label for="fname">Aap ka naam</label>
+    <input id="fname" type="text" placeholder="Naam likhen" required>
+    <label for="fphone">Mobile number</label>
+    <input id="fphone" type="tel" placeholder="03xx xxxxxxx" required>
+    <label for="fservice">Service</label>
+    <select id="fservice">
+     <option>Study Visa</option>
+     <option>Visit / Immigration</option>
+     <option>Settlement / IELTS</option>
+     <option>Doosra Sawal</option>
+    </select>
+    <label for="fmsg">Aap ka sawal</label>
+    <textarea id="fmsg" rows="3" placeholder="Apna sawal likhen..."></textarea>
+    <button class="btn btn-wa" type="submit"><svg class="wa-ico" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp Par Bhejen</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <b>T & I Consultants</b> — Attock · Islamabad · Hazro · London · Riga<br>
+ WhatsApp: 0300 8544320
+</footer>
+
+<a class="float-wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20%2F%20visa%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<div class="stickybar">
+ <a class="call" href="tel:+923008544320">📞 Call Karen</a>
+ <a class="wa" href="https://wa.me/923008544320?text=Assalamualaikum%20Sir%2C%20mujhe%20admission%20%2F%20visa%20ke%20bare%20me%20maloomat%20chahiye." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+</div>
+
+<script>
+// Hero slider auto + dots + swipe
+var slides=document.querySelectorAll('#slides .slide'),dotsBox=document.getElementById('dots'),cur=0,timer;
+slides.forEach(function(_,i){var b=document.createElement('button');if(i===0)b.className='on';b.onclick=function(){go(i);restart()};dotsBox.appendChild(b)});
+var dots=dotsBox.children;
+function go(i){slides[cur].classList.remove('on');dots[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');dots[cur].classList.add('on')}
+function next(){go((cur+1)%slides.length)}
+function restart(){clearInterval(timer);timer=setInterval(next,4500)}
+restart();
+var sx=null,hero=document.querySelector('.hero');
+hero.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+hero.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){go(dx<0?(cur+1)%slides.length:(cur-1+slides.length)%slides.length);restart()}sx=null},{passive:true});
+// Scroll reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('show')},(i%4)*90);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// Contact form -> WhatsApp
+document.getElementById('cform').addEventListener('submit',function(e){
+ e.preventDefault();
+ var n=document.getElementById('fname').value.trim(),p=document.getElementById('fphone').value.trim(),
+ s=document.getElementById('fservice').value,m=document.getElementById('fmsg').value.trim();
+ var txt='Assalamualaikum Sir, mera naam '+n+' hai. Service: '+s+'. Mera number: '+p+(m?'. Sawal: '+m:'');
+ window.open('https://wa.me/923008544320?text='+encodeURIComponent(txt),'_blank');
+});
+</script>
+</body>
+</html>
