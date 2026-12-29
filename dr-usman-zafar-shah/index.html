@@ -286,6 +286,12 @@ function speakWelcome(){
 }
 document.getElementById('listenBtn').addEventListener('click',speakWelcome);
 if('speechSynthesis' in window)speechSynthesis.getVoices();
+// automatic try on load; browser roke to pehle tap/click/scroll par aik dafa
+let welcomed=false;
+function autoWelcome(){if(welcomed)return;welcomed=true;speakWelcome();}
+window.addEventListener('load',()=>{setTimeout(()=>{try{autoWelcome()}catch(e){}},600);});
+['pointerdown','touchstart','click','scroll','keydown'].forEach(ev=>
+  window.addEventListener(ev,()=>{if(!welcomed||!speechSynthesis.speaking){welcomed=false;autoWelcome();}},{once:true,passive:true}));
 // scroll reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
