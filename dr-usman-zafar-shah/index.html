@@ -32,7 +32,10 @@ nav a:hover{color:#fff}
 .hero .badge{display:inline-block;background:rgba(18,194,168,.18);border:1px solid rgba(18,194,168,.5);color:#8ef0dd;padding:5px 14px;border-radius:30px;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
 .hero h1{font-size:38px;line-height:1.15;margin-bottom:10px}
 .hero h1 span{color:var(--teal2)}
-.hero .role{font-size:18px;color:#cfe2f2;margin-bottom:14px}
+.hero .role{display:inline-block;position:relative;overflow:hidden;background:rgba(18,194,168,.18);border:1px solid rgba(18,194,168,.55);color:#dff7f1;padding:9px 20px;border-radius:30px;font-size:16.5px;font-weight:600;letter-spacing:.3px;margin-bottom:18px;box-shadow:0 8px 24px rgba(18,194,168,.18)}
+.hero .role::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);animation:shine 3.6s ease 1.4s infinite}
+@keyframes roleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes roleGlow{0%,100%{box-shadow:0 8px 24px rgba(18,194,168,.18)}50%{box-shadow:0 10px 32px rgba(18,194,168,.42)}}
 .hero p{color:#aec6dc;max-width:560px;margin:0 auto 26px;font-size:15.5px}
 .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;padding:13px 26px;border-radius:30px;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s}
@@ -150,6 +153,7 @@ footer{line-height:1.8}
 .hero h1 span{background:linear-gradient(90deg,var(--teal2),#8ef0dd,var(--gold),var(--teal2));background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradientMove 5s linear infinite}
 .hero-photo img{animation:floaty 5.5s ease-in-out infinite}
 .hero .badge{animation:popIn .8s ease both,floaty 6s ease-in-out 1s infinite}
+.hero .role{animation:popIn .8s ease .3s both,roleFloat 5s ease-in-out 1.2s infinite,roleGlow 3.6s ease-in-out 1.2s infinite}
 .btn{position:relative;overflow:hidden}
 .btn::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg)}
 .btn:hover::after{animation:shine .8s ease}
@@ -241,7 +245,7 @@ nav a:hover::after{transform:scaleX(1)}
     <div>
       <span class="badge fade-up">MBBS (M.D) · Faisalabad</span>
       <h1 class="fade-up d1">Dr. Usman<br><span>Zafar Shah</span></h1>
-      <div class="role fade-up d2">Medical Officer — Emergency, OPD &amp; General Medicine</div>
+      <div><span class="role">Medical Officer — Emergency, OPD &amp; General Medicine</span></div>
       <p class="fade-up d2">A patient-centered, hard-working medical graduate with strong skills in patient assessment, emergency care and accurate medical records — supporting doctors and patients with clinical duties, observation and teamwork.</p>
       <div class="hero-btns fade-up d3">
         <button class="btn btn-teal" id="listenBtn" type="button" style="border:none;cursor:pointer;font-family:inherit">🔊 Listen — Welcome</button>
