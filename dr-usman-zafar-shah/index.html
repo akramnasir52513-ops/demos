@@ -148,7 +148,8 @@ footer b{color:#fff}
       <div class="role fade-up d2">Medical Officer — Emergency, OPD &amp; General Medicine</div>
       <p class="fade-up d2">A patient-centered, hard-working medical graduate with strong skills in patient assessment, emergency care and accurate medical records — supporting doctors and patients with clinical duties, observation and teamwork.</p>
       <div class="hero-btns fade-up d3">
-        <a class="btn btn-teal" href="https://wa.me/923148723560?text=Assalamualaikum%20Dr.%20Usman%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">💬 WhatsApp</a>
+        <button class="btn btn-teal" id="listenBtn" type="button" style="border:none;cursor:pointer;font-family:inherit">🔊 Listen — Welcome</button>
+        <a class="btn btn-ghost" href="https://wa.me/923148723560?text=Assalamualaikum%20Dr.%20Usman%2C%20I%20saw%20your%20portfolio." target="_blank" rel="noopener">💬 WhatsApp</a>
         <a class="btn btn-ghost" href="#experience">View Experience</a>
       </div>
     </div>
@@ -272,6 +273,19 @@ footer b{color:#fff}
 </div>
 
 <script>
+// welcome voice (female) — browser autoplay rokta hai, tap par chalti hai
+function speakWelcome(){
+  try{
+    const u=new SpeechSynthesisUtterance("Welcome to Doctor Usman Zafar Shah's portfolio.");
+    u.lang='en-US';u.rate=.95;u.pitch=1.1;
+    const vs=speechSynthesis.getVoices();
+    const female=vs.find(v=>/female|zira|samantha|google uk english female|microsoft aria|jenny/i.test(v.name))||vs.find(v=>v.lang&&v.lang.startsWith('en'));
+    if(female)u.voice=female;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+  }catch(e){}
+}
+document.getElementById('listenBtn').addEventListener('click',speakWelcome);
+if('speechSynthesis' in window)speechSynthesis.getVoices();
 // scroll reveal
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
